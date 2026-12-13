@@ -9,6 +9,10 @@ LINK_INTERNO = {
     "encaminhamentos.md": "encaminhamentos.html",
     "piloto-rs.md": "piloto-rs.html",
     "piloto-rs-periferia-viva.md": "piloto-rs-periferia-viva.html",
+    "resumo-executivo.md": "resumo-executivo.html",
+    "checklist-vistoria.md": "checklist-vistoria.html",
+    "cotacao-ligacoes.md": "cotacao-ligacoes.html",
+    "perguntas-revisao.md": "perguntas-revisao.html",
     "impactos.json": "impactos.json",
 }
 ORDENADA = re.compile(r"\d{1,2}\. ")
@@ -94,10 +98,12 @@ def converter(texto):
             blocos.append("<ul>" + "".join(itens) + "</ul>")
         elif ORDENADA.match(linha):
             itens = []
+            primeiro = int(linha.split(".", 1)[0])
+            inicio = f' start="{primeiro}"' if primeiro != 1 else ""
             while i < len(linhas) and ORDENADA.match(linhas[i]):
                 itens.append(f"<li>{inline(ORDENADA.sub('', linhas[i], count=1))}</li>")
                 i += 1
-            blocos.append("<ol>" + "".join(itens) + "</ol>")
+            blocos.append(f"<ol{inicio}>" + "".join(itens) + "</ol>")
         elif linha.startswith(">"):
             citacao = []
             while i < len(linhas) and linhas[i].startswith(">"):

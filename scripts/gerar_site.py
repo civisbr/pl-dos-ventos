@@ -46,6 +46,10 @@ DOCUMENTOS = {
     "encaminhamentos": ("docs/encaminhamentos.md", "Encaminhamentos estaduais", "Canais, dados locais e mensagem para encaminhar a proposta às Assembleias do RS, SC e PR."),
     "piloto-rs": ("docs/piloto-rs.md", "Ficha de piloto orçada: Rio Grande do Sul", "Estimativa preliminar do custo de um piloto com 50 vistorias e cerca de 30 obras, com preços do SINAPI."),
     "piloto-rs-periferia-viva": ("docs/piloto-rs-periferia-viva.md", "Piloto gaúcho e Periferia Viva", "Comparação de escopo com os kits federais, estimativa de itens adicionais e roteiro de cotação para o piloto gaúcho."),
+    "resumo-executivo": ("docs/resumo-executivo.md", "Resumo para gabinetes", "Síntese da proposta para parlamentares do RS, SC e PR: problema, solução, custo parcial do piloto e pedidos."),
+    "checklist-vistoria": ("docs/checklist-vistoria.md", "Roteiro preliminar de vistoria", "Versão para validação técnica do que observar antes e depois do reforço de uma cobertura."),
+    "cotacao-ligacoes": ("docs/cotacao-ligacoes.md", "Pedido de cotação das ligações", "Modelo para cotar conectores e fixações entre telhado e paredes no piloto gaúcho."),
+    "perguntas-revisao": ("docs/perguntas-revisao.md", "Perguntas para a revisão externa", "Roteiro de perguntas para a revisão jurídica e de engenharia da minuta."),
     "metodologia": ("dados/metodologia.md", "Metodologia dos dados", "Como os registros do Atlas Digital de Desastres foram agregados e quais são os limites da comparação."),
 }
 ETAPAS = {

@@ -138,7 +138,11 @@ class Markdown(unittest.TestCase):
         html = converter("1. um\n2. [dois](https://exemplo.org)\n\ntexto")
         self.assertIn("<ol><li>um</li><li><a", html)
         self.assertIn("<p>texto</p>", html)
-        self.assertNotIn("<ol>", converter("2013. Depois do tornado"))
+        self.assertNotIn("<ol", converter("2013. Depois do tornado"))
+
+    def test_lista_numerada_continua_apos_subtitulo(self):
+        html = converter("1. um\n\n**B**\n\n2. dois\n3. três")
+        self.assertIn('<ol start="2"><li>dois</li><li>três</li></ol>', html)
 
     def test_rejeita_link_perigoso(self):
         with self.assertRaises(ValueError):

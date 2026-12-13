@@ -13,9 +13,13 @@ A iniciativa propõe identificar e reforçar coberturas vulneráveis **antes do 
 O [site do PL dos Ventos](https://civisbr.github.io/pl-dos-ventos/) apresenta a proposta, permite comparar dados por estado e reúne as movimentações confirmadas das sugestões estaduais.
 
 - [Minuta-modelo estadual](docs/minuta-modelo.md): texto preliminar e justificação da proposta.
+- [Resumo para gabinetes](docs/resumo-executivo.md): síntese da proposta para parlamentares.
 - [Encaminhamentos para RS, SC e PR](docs/encaminhamentos.md): contexto local e canais das Assembleias Legislativas.
 - [Ficha de piloto orçada para o RS](docs/piloto-rs.md): estimativa preliminar de custo com preços do SINAPI.
 - [Estudo comparativo do piloto gaúcho com o Periferia Viva](docs/piloto-rs-periferia-viva.md): revisão de escopo, impacto indicativo e roteiro de cotação das ligações.
+- [Roteiro preliminar de vistoria](docs/checklist-vistoria.md): itens a observar antes e depois do reforço, para validação técnica.
+- [Pedido de cotação das ligações](docs/cotacao-ligacoes.md): modelo para obter preços de conectores e fixações.
+- [Perguntas para a revisão externa](docs/perguntas-revisao.md): roteiro para jurista e engenheiro.
 - [Proposições e instrumentos correlatos](docs/verificacao-projetos-existentes.md): referências para a análise da iniciativa.
 - [Metodologia dos dados](dados/metodologia.md): fonte, recorte, indicadores e limitações.
 - [Totais por unidade da Federação](dados/impactos.json): dados agregados em formato aberto.

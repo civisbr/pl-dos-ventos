@@ -62,7 +62,7 @@ Considerando apenas os itens já estimados, com BDI, o piloto representa cerca d
 
 ## Próximos passos
 
-- Cotar os conectores e as fixações das ligações com fornecedores do RS.
+- Cotar os conectores e as fixações das ligações com fornecedores do RS, com o [modelo de pedido de cotação](cotacao-ligacoes.md).
 - Substituir a distribuição hipotética entre os níveis pelos resultados das primeiras vistorias.
 - Ajustar os preços ao município escolhido e à data de execução.
 - Conferir os valores com engenheiro orçamentista antes de apresentá-los como estimativa oficial.

@@ -26,7 +26,7 @@ Cada manifestação apresenta a mesma política preventiva, com justificação e
 
 **Canal.** [Ouvidoria-Geral da Assembleia Legislativa do Paraná](https://alep.sisgop.pr.gov.br/cidadao/1), que recebe sugestões. O portal da Assembleia também tem a opção “Sugira um projeto de lei”, em Participação cidadã; se ela não abrir o formulário, usar a Ouvidoria e pedir encaminhamento à área legislativa.
 
-**Adequação local.** A [legislação do FECAP](https://www.defesacivil.pr.gov.br/Pagina/Legislacoes-FECAP), incluindo a Lei nº 21.720/2023 e suas alterações, prevê transferências municipais para ações de prevenção, mitigação e preparação em áreas de risco. Confirmar se a regulamentação admite vistorias, assistência técnica e reforço de coberturas em moradias particulares.
+**Adequação local.** A [legislação do FECAP](https://www.defesacivil.pr.gov.br/Pagina/Legislacoes-FECAP), incluindo a Lei nº 21.720/2023, alterada pela [Lei nº 22.398/2025](https://www.parana.pr.gov.br/sites/default/arquivos_restritos/files/documento/2025-05/pl226.2025lei22.398_ass.pdf), prevê transferências aos municípios para ações de prevenção, mitigação e preparação em áreas de risco, inclusive obras e serviços de engenharia. O pedido do município depende de análise do Conselho Diretor do Fundo. Confirmar se a regulamentação admite vistorias, assistência técnica e reforço de coberturas em moradias particulares.
 
 ## Mensagem para o formulário
 
@@ -52,7 +52,7 @@ No lugar de “[parágrafo do estado]”, usar o texto correspondente:
 
 - **Rio Grande do Sul:** “Solicito, em especial, que seja avaliado se a modalidade A Casa é Sua – Reforma pode atender moradias cuja cobertura apresente vulnerabilidade técnica antes de um vendaval. Caso haja impedimento, peço a indicação das famílias ou despesas que ficariam de fora e da eventual necessidade de alteração legislativa. Para subsidiar a análise, apresento a ficha preliminar de um piloto com 50 diagnósticos e cerca de 30 obras: https://civisbr.github.io/pl-dos-ventos/piloto-rs.html”
 - **Santa Catarina:** “Em Santa Catarina, os registros de vendavais e ciclones de 1991 a 2025 somam 274.627 moradias danificadas ou destruídas; uma mesma moradia pode aparecer em mais de um registro. Solicito que seja avaliada a viabilidade de um piloto em parceria com um município catarinense e identificado o instrumento estadual que poderia custear diagnósticos e reforços preventivos.”
-- **Paraná:** “No Paraná, solicito que seja avaliado se os repasses do FECAP aos municípios podem custear, antes de um desastre, diagnóstico, projeto, materiais, execução e vistoria final em moradias particulares vulneráveis. Caso apenas parte dessas despesas seja elegível, peço que sejam indicadas as etapas abrangidas e as que exigiriam outro instrumento.”
+- **Paraná:** “No Paraná, solicito que seja avaliado se os repasses do FECAP aos municípios para prevenção, previstos na Lei nº 21.720/2023 com a redação da Lei nº 22.398/2025, podem custear, antes de um desastre, diagnóstico, projeto, materiais, execução e vistoria final em moradias particulares vulneráveis. Caso apenas parte dessas despesas seja elegível, peço que sejam indicadas as etapas abrangidas e as que exigiriam outro instrumento.”
 
 ## Depois do envio
 
