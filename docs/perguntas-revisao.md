@@ -14,7 +14,7 @@ Perguntas para orientar a revisão da [minuta](minuta-modelo.md) por jurista e p
 
 **Orçamento**
 
-4. O texto cria despesa obrigatória? Que estimativa exigem o art. 113 do ADCT e os arts. 16, 17 e 26 da Lei de Responsabilidade Fiscal?
+4. O texto cria despesa obrigatória, mesmo com a ressalva do art. 7º? Que estimativa exigem o art. 113 do ADCT e os arts. 16, 17 e 26 da Lei de Responsabilidade Fiscal? Como a tese da [ADI 7633](https://www.migalhas.com.br/quentes/454930/stf-beneficio-fiscal-exige-estimativa-de-impacto-orcamentario), de 30/04/2026, que menciona despesas obrigatórias, e a [ADI 6303](https://juris.damasio.com.br/jurisprudencia/julgado/1046/lei-estadual-e-concessao-de-beneficio-fiscal-sem-previa-estimativa-de-impacto-orcamentario-e-financeiro), que aplica o art. 113 a todos os entes, alcançam esta minuta?
 5. A obra em imóvel particular pode ser paga diretamente ao executor? Que instrumento usar com os municípios?
 
 **Famílias e imóveis**
@@ -33,7 +33,7 @@ Perguntas para orientar a revisão da [minuta](minuta-modelo.md) por jurista e p
 
 **Normas e critérios**
 
-1. Como aplicar a NBR 6123 e a NBR 15575-5 ao reforço de uma casa existente? A NBR 16280 e a NBR 16747 são cabíveis?
+1. Como aplicar a NBR 6123 ao reforço de uma casa existente? O texto vigente da NBR 15575-1 mantém a exclusão de construções preexistentes, reformas e retrofit, [descrita pelo IPT](https://escriba.ipt.br/pdf/171859.pdf) para a edição de 2013? Nesse caso, o que deve constar de um caderno técnico próprio? A NBR 16280 e a NBR 16747 são cabíveis?
 2. Que nível de desempenho é viável em casas autoconstruídas, e como comunicar o limite do reforço à família?
 3. Que limites objetivos impedem o início da obra por causa de paredes, fundações ou risco de colapso?
 
