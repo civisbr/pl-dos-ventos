@@ -4,6 +4,8 @@
 
 Esta ficha estima a ordem de grandeza do custo de um piloto do programa previsto na [minuta-modelo](minuta-modelo.md). É um cenário para apoiar a conversa com o Estado e os municípios. Não é orçamento de obra e não substitui projeto, vistoria nem cotação.
 
+O [estudo comparativo com o Periferia Viva](piloto-rs-periferia-viva.md) estima o impacto de itens adicionais de cobertura e apresenta um roteiro para cotar as ligações entre telhado e paredes.
+
 ## Cenário
 
 - Um município do RS, com 50 vistorias de diagnóstico e cerca de 30 obras.

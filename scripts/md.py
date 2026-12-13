@@ -8,6 +8,7 @@ LINK_INTERNO = {
     "minuta-modelo.md": "minuta-modelo.html",
     "encaminhamentos.md": "encaminhamentos.html",
     "piloto-rs.md": "piloto-rs.html",
+    "piloto-rs-periferia-viva.md": "piloto-rs-periferia-viva.html",
     "impactos.json": "impactos.json",
 }
 ORDENADA = re.compile(r"\d{1,2}\. ")
