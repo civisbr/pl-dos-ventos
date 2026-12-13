@@ -36,7 +36,7 @@ Cada manifestação apresenta a mesma política preventiva, com justificação e
 >
 > A proposta permite que a família receba diagnóstico técnico antes de qualquer desastre. Quando houver indicação de reforço, o programa poderá apoiar o projeto, os materiais e a mão de obra, com vistoria final por profissional diferente do executor e entrega de registro escrito ao morador.
 >
-> Trata-se de minuta preliminar, publicada em 24/11/2026 e revisada em 26/11/2026, sujeita à análise técnica e jurídica da Casa, inclusive quanto à iniciativa legislativa.
+> Trata-se de minuta preliminar, publicada em 24/11/2026 e revisada em 13/12/2026, sujeita à análise técnica e jurídica da Casa, inclusive quanto à iniciativa legislativa.
 >
 > Solicito que a minuta seja encaminhada à comissão ou ao gabinete com atuação em habitação ou em proteção e defesa civil, para avaliação de sua adoção como proposição legislativa ou de encaminhamento ao Poder Executivo. Peço a confirmação de recebimento, o número de registro, se disponível, e a indicação da unidade destinatária.
 >

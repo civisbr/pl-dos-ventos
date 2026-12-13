@@ -1,6 +1,6 @@
 # Minuta-modelo de projeto de lei estadual
 
-**Proposta cidadã preliminar · CivisBR · publicada em 24 de novembro de 2026 · revisada em 26 de novembro de 2026**
+**Proposta cidadã preliminar · CivisBR · publicada em 24 de novembro de 2026 · revisada em 13 de dezembro de 2026**
 
 Modelo para três encaminhamentos estaduais independentes, ao Rio Grande do Sul, a Santa Catarina e ao Paraná. Cada Assembleia deve avaliar a redação e a via legislativa cabíveis em seu estado.
 
@@ -32,6 +32,8 @@ V – respeito às restrições de ocupação em áreas de risco e, quando a int
 
 VI – tratamento dos dados pessoais dos beneficiários restrito às finalidades do Programa, observada a Lei federal nº 13.709, de 14 de agosto de 2018.
 
+**Parágrafo único.** Entre moradias com exposição a ventos fortes e vulnerabilidade da cobertura equivalentes, terão preferência na ordem de atendimento as famílias de baixa renda com crianças, gestantes, pessoas idosas ou pessoas com deficiência, na forma do regulamento.
+
 **Art. 3º** O apoio preventivo poderá abranger:
 
 I – vistoria e diagnóstico da cobertura, incluindo a identificação de elementos de apoio e ligações relevantes;
@@ -54,6 +56,8 @@ IV – acompanhamento da execução, vistoria final e entrega de orientações d
 
 **§ 4º** O profissional que executar a intervenção, ou profissional a ele vinculado nos termos do regulamento, não poderá realizar a vistoria final dessa mesma intervenção.
 
+**§ 5º** A intervenção não será iniciada quando a avaliação técnica identificar instabilidade de paredes ou de fundações, risco de colapso ou outra condição da moradia que impeça a execução segura do reforço, conforme critérios objetivos definidos em regulamento. Nessa hipótese, aplicam-se o registro escrito previsto no § 3º e o encaminhamento previsto no art. 2º, V, e o risco iminente será comunicado de imediato ao órgão municipal de proteção e defesa civil, observado o art. 2º, VI.
+
 **Art. 5º** O atendimento será comprovado por registro técnico de execução e vistoria final. Fica instituído o Selo Estadual de Reforço Preventivo de Cobertura, que a intervenção poderá receber, com indicação dos elementos vistoriados, do alcance da avaliação e das condições de validade definidas em regulamento.
 
 **§ 1º** O selo é declaratório da intervenção verificada, e seu alcance fica limitado aos elementos e condições registrados na vistoria.
@@ -64,7 +68,7 @@ IV – acompanhamento da execução, vistoria final e entrega de orientações d
 
 **Art. 6º** O Programa poderá ser implantado inicialmente em projeto-piloto, em cooperação com municípios, com divulgação de critérios de seleção e de resultados agregados.
 
-**Parágrafo único.** A avaliação deverá considerar o número de diagnósticos e de intervenções concluídas, o custo por moradia e os danos documentados em eventos posteriores, quando houver dados que permitam a comparação.
+**Parágrafo único.** A avaliação será publicada, observado o art. 2º, IV, e deverá considerar o número de diagnósticos e de intervenções concluídas, o custo médio por moradia em cada tipo de intervenção e os danos documentados em eventos posteriores, quando houver dados que permitam a comparação.
 
 **Art. 7º** As ações do Programa observarão as dotações orçamentárias disponíveis e as regras dos instrumentos de financiamento aplicáveis.
 
@@ -88,11 +92,12 @@ A experiência comparada indica caminhos e limites, e as fontes estão listadas 
 - Avaliar o custo e a capacidade de vistoria antes de fixar validade, renovação, cassação por fraude ou alteração posterior e equivalência de selos, bem como a verificação da autenticidade de cada selo por código, sem divulgar dados pessoais nem o endereço do imóvel. A cassação é uma sanção e pode exigir previsão em lei, não só em regulamento.
 - Definir com jurista se a lei pode fixar prazo para a regulamentação, pois impor prazo ao Executivo pode ser questionado como vício de iniciativa.
 - Definir os beneficiários elegíveis (proprietários, possuidores e inquilinos), a anuência do proprietário quando a moradia for alugada e o tratamento de moradias em condomínio.
-- Fixar o critério objetivo de baixa renda (por exemplo, inscrição no CadÚnico ou faixa de renda), o limite de um atendimento por imóvel e a ordem de atendimento. Antes do piloto, avaliar o relatório de impacto à proteção de dados pessoais e o risco de que dados agregados em município pequeno identifiquem famílias. A competência privativa da União sobre proteção de dados (Constituição, art. 22, XXX) limita regras próprias do estado.
+- Fixar o critério objetivo de baixa renda (por exemplo, inscrição no CadÚnico ou faixa de renda), o limite de um atendimento por imóvel e a ordem de atendimento. Definir também como comprovar a composição familiar usada na preferência do art. 2º, parágrafo único, com coleta mínima, pois gestação e deficiência são dados pessoais sensíveis. Antes do piloto, avaliar o relatório de impacto à proteção de dados pessoais e o risco de que dados agregados em município pequeno identifiquem famílias. A competência privativa da União sobre proteção de dados (Constituição, art. 22, XXX) limita regras próprias do estado.
 - Avaliar a articulação com a [Lei federal nº 11.888/2008](https://www.planalto.gov.br/ccivil_03/_ato2007-2010/2008/lei/l11888.htm), que assegura assistência técnica pública e gratuita para habitação de interesse social a famílias com renda de até três salários mínimos. O art. 2º, § 1º, inclui a reforma entre os trabalhos abrangidos, o que dá base à assistência técnica do Programa; o custeio de materiais e mão de obra exige desenho financeiro próprio.
 - Prever em regulamento, para os recursos do apoio, a medição antes do desembolso, o pagamento direto ao executor, a tabela de referência de preços, o teto por moradia, a devolução em caso de desvio, a vistoria amostral por terceiro e a separação entre quem seleciona o beneficiário, quem executa a obra e quem autoriza o pagamento. Tratar também os casos especiais: telhas de fibrocimento com amianto, bens tombados, estrutura com cupim ou corrosão e segurança do trabalho em altura.
 - No Rio Grande do Sul, verificar com a área de habitação se a modalidade A Casa é Sua – Reforma ([Lei nº 16.138/2024](https://www.habitacao.rs.gov.br/upload/arquivos/202510/20120208-lei-16-138.pdf), art. 7º, § 4º), que inclui moradias de baixa renda em habitabilidade precária, já pode atender coberturas vulneráveis antes de um desastre. O art. 10 exige titularidade do beneficiário ou processo de aquisição de direito real, o que pode excluir inquilinos e ocupantes informais. Cópia arquivada no repositório em docs/fontes/lei-rs-16138-2024.pdf (texto original publicado no DOE de 10/06/2024, em versão da Consultoria Legislativa da Assembleia, sem conferência de alterações posteriores; baixada em 26/11/2026 do endereço acima; SHA-256 ac943ac56b60882b1bbad61fa2ed63810ecfdd5269eff81ded8cfd485eb9b99c).
 - Prever cooperação com os municípios para o licenciamento, para compatibilizar o licenciamento e reduzir o risco de embargo de obra apoiada pelo Estado.
+- Definir com engenheiro estrutural os critérios objetivos que impedem o início da intervenção (art. 4º, § 5º) e o fluxo de comunicação de risco iminente à defesa civil municipal.
 - Detalhar o desenho da avaliação do piloto, com comparação com imóveis sem intervenção, a intensidade do vento em cada evento e a taxa de destelhamento como indicador principal.
 - Verificar com jurista a competência para qualquer efeito do selo sobre seguros: legislar sobre seguros é matéria da União ([Constituição, art. 22, VII](https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm)). Um estado provavelmente só pode criar o selo e prever seu reconhecimento voluntário; descontos dependem de regulação federal ou de acordo com as seguradoras.
 - Identificar as normas técnicas brasileiras aplicáveis a reforço de cobertura e ligações, incluindo a ABNT NBR 16280 (reforma em edificações) e a ABNT NBR 16747 (inspeção predial), ainda não avaliadas, pois os estudos citados na Justificação usam normas e sistemas construtivos de outro país.

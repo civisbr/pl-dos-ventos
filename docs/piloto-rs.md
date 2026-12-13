@@ -10,7 +10,7 @@ O [estudo comparativo com o Periferia Viva](piloto-rs-periferia-viva.md) estima 
 
 - Um município do RS, com 50 vistorias de diagnóstico e cerca de 30 obras.
 - Casa-tipo térrea, com cerca de 50 m² de área construída, telhado de madeira em duas águas e cerca de 60 m² de cobertura, incluindo beirais.
-- As 20 vistorias que não resultam em obra entram no custo. Elas correspondem a casas cujo reforço não se mostra necessário ou cabível, ou cuja eficácia fica comprometida (arts. 2º, V, e 4º, § 3º, da minuta).
+- As 20 vistorias que não resultam em obra entram no custo. Elas correspondem a casas cujo reforço não se mostra necessário ou cabível, ou cuja eficácia fica comprometida (arts. 2º, V, e 4º, §§ 3º e 5º, da minuta).
 - As obras foram distribuídas em três níveis de intervenção, em proporção hipotética: 15 de nível 1, 10 de nível 2 e 5 de nível 3.
 
 ## Fonte dos preços
